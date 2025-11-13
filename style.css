@@ -1,0 +1,105 @@
+.global {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+body {
+  background: linear-gradient(223deg, #17181a 0%, #17181a 100%);
+}
+.wrap__btn {
+  display: flex;
+  justify-content: end;
+  width: 100%;
+}
+button {
+  width: 100%;
+  border: none;
+}
+.number {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 32px;
+  color: #29a8ff;
+  border-radius: 16px;
+  padding: 6px 4px;
+  width: 62px;
+  height: 60px;
+  background: #303136;
+}
+.number1 {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 32px;
+  color: #29a8ff;
+  border-radius: 16px;
+  padding: 6px 4px;
+  width: 62px;
+  height: 60px;
+  background: #303136;
+}
+.dot_btn {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 32px;
+  color: #29a8ff;
+  border-radius: 16px;
+  padding: 6px 4px;
+  width: 62px;
+  height: 60px;
+  background: #303136;
+}
+.operBtn {
+  border-radius: 16px;
+  padding: 6px 4px;
+  width: 62px;
+  height: 60px;
+  background: #005db2;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 32px;
+  color: #339dff;
+}
+.resultBtn {
+  border-radius: 12px;
+  padding: 6px 4px;
+  width: 62px;
+  height: 60px;
+  background: #1991ff;
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 32px;
+  color: #b2daff;
+}
+.exponentiation_btn,
+.drop_btn,
+.koren_btn {
+  border-radius: 16px;
+  padding: 6px 4px;
+  width: 62px;
+  height: 62px;
+  background: #616161;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 24px;
+  color: #a5a5a5;
+}
+.clearBtn,
+.percent_btn,
+.clearBtnCe,
+.del_btn {
+  border-radius: 16px;
+  width: 62px;
+  height: 62px;
+  background: #13118a;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 24px;
+  color: #a5a5a5;
+}
+.input {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 48px;
+  color: #fff;
+  text-align: end;
+}
